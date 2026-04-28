@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1054742640258",
+    "project_id": "ezyhouse-878db",
+    "storage_bucket": "ezyhouse-878db.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1054742640258:android:81dd4d0aa65de4924ba69b",
+        "android_client_info": {
+          "package_name": "com.example.ezy_house"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAabqDHqHNoEOyUZ7g23-9rRx9qMhzBw00"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
